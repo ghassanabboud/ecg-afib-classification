@@ -1,0 +1,21 @@
+name: ghassan_abboud_capstone
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.8
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - jupyter
+  - notebook
+  - ipykernel
+  - scipy
+  - statsmodels
+  - tqdm
+  - pip
+  - pip:
+      - wfdb
+      - neurokit2
